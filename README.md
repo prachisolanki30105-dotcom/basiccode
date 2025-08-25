@@ -1,0 +1,2 @@
+# basiccode
+c &amp; py
